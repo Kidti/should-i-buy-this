@@ -1,0 +1,6 @@
+{
+  "name": "Should I Buy This?",
+  "description": "Decide whether a purchase is worth it by translating item price into hours and workdays of your labor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
